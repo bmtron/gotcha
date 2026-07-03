@@ -1,0 +1,10 @@
+[package]
+name = "gotcha"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tree-sitter = "0.26.10"
+tree-sitter-c-sharp = "0.23.5"
+git2 = "0.21.0"
+clap = { version = "4.6.1", features = [ "derive" ]}
